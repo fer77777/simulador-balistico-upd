@@ -1,0 +1,32 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "ESNext",
+        "moduleResolution": "bundler",
+        "allowJs": true,
+        "noEmit": true,
+        "isolatedModules": true,
+        "esModuleInterop": true,
+        "forceConsistentCasingInFileNames": true,
+        "strict": true,
+        "noImplicitAny": true,
+        "skipLibCheck": true,
+        "baseUrl": ".",
+        "paths": {
+            "@/*": ["./resources/js/*"],
+            "ziggy-js": ["./vendor/tightenco/ziggy"]
+        },
+        "jsx": "react-jsx",
+        
+        /* AGREGA ESTO: */
+        "types": ["vite/client", "three"], 
+        "lib": ["DOM", "DOM.Iterable", "ESNext"]
+    },
+    /* ACTUALIZA EL INCLUDE PARA QUE RECONOZCA LOS .d.ts */
+    "include": [
+        "resources/js/**/*.ts", 
+        "resources/js/**/*.tsx", 
+        "resources/js/**/*.d.ts",
+        "resources/js/components/*.tsx"
+    ]
+}
